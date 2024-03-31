@@ -1,0 +1,13 @@
+## HIDDEN-PLACES
+Nosso aplicativo é um tipo de rede social para apreciadores de grafite e "grafiteiros" ou artistas de rua.
+
+### Como funciona
+- O aplicativo é uma rede social, o usuário deve realizar um cadastro para navegar no aplicativo. <br>
+Ao fazer o cadastro utilizando e-mail e senha, e escolhendo um nome de usuário e de exibição, o usuário agora tem acesso ao app. Onde ele pode fazer<br> postagens, que possuam ou não localização (sempre lembrando que o app é voltado para arte de rua), repostar outras postagens e comenta, e também <br>
+acompanhar outros artistas. <br>
+- Já na área de configuração, inicialmente o cliente pode personalizar as preferências do app, verificar a segurança, como habilitar o 2FA e até mesmo <br>
+mudar a privacidade de sua conta.
+- Também pode verificar o FAQ, e mais futuramente, temos em nossos planos adicionar uma forma de contato.
+
+### O que planejamos implementar
+
