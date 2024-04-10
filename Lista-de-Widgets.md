@@ -41,3 +41,5 @@ Na terceira tela (Tela de Configuração):
 
 Na quarta tela (Tela de FAQ):
 - No header do FAQ
+
+Na AppBar, temos uma imagem no centro (logo do projeto)
