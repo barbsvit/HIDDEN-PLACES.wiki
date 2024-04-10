@@ -30,6 +30,7 @@ pode ser customizado, como cor de fundo e até arredondamento de suas bordas. <b
 
 ## Imagem
 É um widget que exibe uma imagem, que pode ser do proprio projeto ou até mesmo carregada a partir de uma URL. Podendo ser em diversos formatos, como, JPG, PNG, GIF e outros. <br>
+
 Na primeira tela:
 - [Quando houver] Nas postagens 
 
