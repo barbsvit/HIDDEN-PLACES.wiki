@@ -1,5 +1,6 @@
 ## HIDDEN-PLACES
 Nosso aplicativo é um tipo de rede social para apreciadores de grafite e "grafiteiros" ou artistas de rua.
+![Design sem nome](https://github.com/barbsvit/HIDDEN-PLACES/assets/127262745/37d21cc9-3700-4e2a-9d93-4b318b985560)
 
 ### Como funciona
 - O aplicativo é uma rede social, voltada para artistas de rua que tem como objetivo a exposição de grafites e outros tipos de artes de rua. O usuário deve realizar um cadastro para navegar no aplicativo. <br>
