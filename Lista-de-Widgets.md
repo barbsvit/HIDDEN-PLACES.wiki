@@ -1,24 +1,30 @@
-## ElevatedButton
-É um widget interativo, que ao ser pressionado, ele realiza uma ação estabelecida. <br>
-Os botões na primeira tela (Tela Principal) são:
+## IconButton
+É um ícone impresso em um botão, que realiza uma ação ao ser pressionado. <br>
+Os botões de ícone presentes na primeira tela:
 - Perfil (Canto superior esquerdo)
 - Menu (Canto superior direito)
 - Curtida
 - Repostar
 - Comentário
-- [Quando houver] Localização <br>
+- [Quando houver] Localização
 - Adicionar
 
-Os botões na segunda tela (Tela de Perfil) são:
+Os botões ícone na segunda tela (Tela de Perfil) são:
 - Editar (Canto superior direito, próximo a foto do usuário)
+
+<br>
+
+## TextButton
+É um botão em formato de texto que executa uma ação ao ser pressionado.
+
 
 <br>
 
 ## AppBar
 É uma barra de ferramentas que comumente comporta outros widgets. Pode executar diversas ações, que são baseadas em seus filhos. <br>
-- Em nosso aplicativo, ela está presente em todas as telas na parte superior da tela.
+- Ela esta presente em todas as telas da aplicação.
 
-### Seus principais parâmetros:
+### Seus principais parâmetros são:
 - `Action` Uma lista de widgets a serem exibidos em uma linha após o widget de título;
 - `backgroundColor` Define a cor de fundo da AppBar;
 
@@ -29,7 +35,7 @@ Os botões na segunda tela (Tela de Perfil) são:
 O Container é uma área de contenção de elementos (filhos), que limita como os filhos devem se comportar dentro de sua limitações. O Container também <br>
 pode ser customizado, como cor de fundo e até arredondamento de suas bordas. <br>
 - Na tela principal temos as postagens como container, que contém Textos, Imagens e botões.
-- Já na segunda terceira tela (configurações) os containers estão presentes nas três áreas que podem ser acessadas, sendo elas Privacidade, Segurança e Preferências.
+- Já na terceira tela (configurações) os containers estão presentes nas três áreas que podem ser acessadas, sendo elas Privacidade, Segurança e Preferências.
 
 ### Seus principais parâmetros são: 
 - `Alignment` Define o posicionamento das crianças dentro do container;
