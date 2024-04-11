@@ -12,11 +12,29 @@ Os botões de ícone presentes na primeira tela:
 Os botões ícone na segunda tela (Tela de Perfil) são:
 - Editar (Canto superior direito, próximo a foto do usuário)
 
+Os botões de ícone na quarta tela (FAQ) são:
+- Botão para baixo
+
+### Seus principais parâmetros são:
+- `Icon` Define o ícone que será exibido;
+- `onPressed` Define a ação que o botão fará ao ser pressionado;
+- `alignment` Define como o ícone será posicionado dentro do botão;
+- `constraints` Restrições adicionais que podem ser adicionadas ao botão.
+
 <br>
 
 ## TextButton
-É um botão em formato de texto que executa uma ação ao ser pressionado.
+É um botão em forma de texto que executa uma ação ao ser pressionado.
+Os botões de texto presentes em nossa aplicação estão na terceira tela (Configurações):
+- As opções de áreas de configuração, são TextButtons
 
+### Seus principais parâmetros são:
+- `Enabled` Habilita o botão;
+- `onPressed` Define a ação que o botão fará ao ser pressionado;
+- `style` Customiza a aparência do botão.
+
+> [!NOTE]
+> Grande parte dos parâmetros dos botões são aplicáveis a outros botões de diferentes tipos
 
 <br>
 
@@ -50,7 +68,6 @@ pode ser customizado, como cor de fundo e até arredondamento de suas bordas. <b
 
 Na primeira tela:
 - [Quando houver] Nas postagens 
-- Botão de Perfil
 
 Na segunda tela (Tela de Perfil):
 - Foto de Perfil
