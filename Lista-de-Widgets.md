@@ -34,7 +34,7 @@ Os botões de texto presentes em nossa aplicação estão na terceira tela (Conf
 - `style` Customiza a aparência do botão.
 
 > [!NOTE]
-> Grande parte dos parâmetros dos botões são aplicáveis a outros botões de diferentes tipos
+> Grande parte dos parâmetros dos botões são aplicáveis a outros botões de diferentes tipos.
 
 <br>
 
