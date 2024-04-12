@@ -10,4 +10,5 @@ mudar a privacidade de sua conta.
 - Também pode verificar o FAQ, e mais futuramente, temos em nossos planos adicionar uma forma de contato.
 
 ### O que planejamos implementar
-
+A aplicação está sempre sujeita a mudanças e melhorias, algumas delas que já estão nos planos são:
+- Tela de Postagem: Tela onde o cliente poderá criar uma postagem, como um texto e ou uma foto, e assim postá-la.
