@@ -7,3 +7,6 @@
 Esta aplicação, além da tela de início (que se trata de uma tela splash, isto é, que apenas inicializa o app) possuí quatro telas, sendo estas essenciais para a navegação. Vale ressaltar, que este aplicativo será feito através da IDE VS CODE utilizando a linguagem de programção Flutter, que se baseia em JavaScript. O segmento de nossas telas é: Inicialização -> Feed -> Postagens -> Cadastro -> Configurações -> FAQ. **Vale ressaltar que, por ser uma pseudo rede social, é possível acessar as telas de configuração e de cadastro através do feed.**
 Abaixo uma visão de como o fluxo de telas se aplicaria: 
 
+
+![Fluxo de Tela](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/FluxoTela.png)
+
