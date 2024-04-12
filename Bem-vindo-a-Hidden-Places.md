@@ -8,5 +8,26 @@ Esta aplicação, além da tela de início (que se trata de uma tela splash, ist
 Abaixo uma visão de como o fluxo de telas se aplicaria: 
 
 
-![Fluxo de Tela](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/FluxoTela.png)
+![Caminho das Telas](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/Captura%20de%20tela%202024-04-12%20162910.png)
 
+
+## Protótipo
+``O protótipo da aplicação visa ser minimalista, focando nos elementos principais e importantes da aplicação.``
+
+ 
+![Prototipo](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/Repositorio/Prot%C3%B3tipo.png)
+
+## Telas dinâmicas e telas estáticas
+### Estáticas
+São telas que, mesmo com a evolução do projeto, não sofrerão mudanças repentinas por atualizações dentro da aplicação. As telas estáticas neste caso, são as telas de inicialização, a de FAQ e a de Configurações. 
+
+![Telas Estáticas](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/Repositorio/TelasEstaticas.png)
+
+### Dinâmicas
+
+Serão todas as telas que sofrerão mudanças em seus dados, causadas por atualizações de página e/ou mudanças de informações. Neste caso, as telas dinâmicas serão as telas de feed e o perfil/login do usuário. 
+
+![Telas Dinâmicas](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/Repositorio/TelasDinamicas.png)
+
+# MVP (Minímo Produto Viável)
+O minímo produto viável, ou MVP de uma aplicação, são as poucas telas necessárias para que a aplicação funcione de forma coerente e sem erros. No caso de nosso aplicativo, o Hidden Places temseu funcionamento básico apenas com as telas de Feed e a tela de Login do usuário, pois com elas é possível a perfeita movimentação. Na próxima atualização de nossa aplicação, também deveremos implementar, muito possivelmente, a tela de postagem, que se tornará uma das telas estáticas (**vide tópico Estáticas**).
