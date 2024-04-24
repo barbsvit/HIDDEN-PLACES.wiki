@@ -1,1 +1,1 @@
-Durante o desenvolvimento da aplicação MVP, houveram algumas divêrgencias com relação a alguns códigos, modificações tiveram de ser feitas para que se tornasse um tanto mais homogênea.
+Durante o desenvolvimento da aplicação MVP, houveram algumas divêrgencias com relação a alguns códigos, modificações tiveram de ser feitas para que se tornasse um tanto mais homogênea. Não houve a implementação de buttons na página de configurações, pois visamos a praticidade e funcionalidade do MVP em primeiro lugar. Também não utilizamos 
