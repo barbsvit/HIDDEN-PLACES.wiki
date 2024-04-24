@@ -1,0 +1,1 @@
+Durante o desenvolvimento da aplicação MVP, houveram algumas divêrgencias com relação a alguns códigos, modificações tiveram de ser feitas para que se tornasse um tanto mais homogênea.
