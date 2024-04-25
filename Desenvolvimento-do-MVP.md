@@ -11,7 +11,9 @@ Percebemos que, o aplicativo ficou com um design mais limpo apenas com o cinza e
 ### Drawer 
  - Cria um menu lateral do lado esquerdo da tela e, caso queiram utilizá-lo ao lado contrário, o comando deverá ser realocado para endDrawer.
 
-#Funcionalidade
+# Funcionalidade
+![Prints de Tela](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/MVP/Design%20sem%20nome.png)
+
 
 
 
