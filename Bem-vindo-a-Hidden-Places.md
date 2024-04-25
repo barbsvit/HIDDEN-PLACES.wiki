@@ -8,7 +8,7 @@ Esta aplicação, além da tela de início (que se trata de uma tela splash, ist
 Abaixo uma visão de como o fluxo de telas se aplicaria: 
 
 
-![Caminho das Telas](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/Captura%20de%20tela%202024-04-12%20162910.png)
+![Caminho das Telas](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/FluxoTela.png)
 
 
 ## Protótipo
