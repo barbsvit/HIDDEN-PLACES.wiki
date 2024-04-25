@@ -14,6 +14,8 @@ Percebemos que, o aplicativo ficou com um design mais limpo apenas com o cinza e
 # Funcionalidade
 ![Prints de Tela](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/MVP/Design%20sem%20nome.png)
 
+https://github.com/barbsvit/HIDDEN-PLACES/assets/127262745/451d3ed2-d531-4760-a179-398cf4a012e1
+
 
 
 
