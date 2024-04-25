@@ -1,1 +1,0 @@
-Welcome to Hidden Places Wiki!
