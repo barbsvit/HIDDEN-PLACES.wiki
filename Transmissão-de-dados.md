@@ -4,7 +4,7 @@ Após o desenvolvimento do MVP no primeiro bimestre, foi requisitado que para o 
 ## Novas Telas
 Para que a passagem de dados pudesse ser feita de forma eficiente, foram introduzidas duas novas telas, sendo a de cadastro e a de login. Elas funcionam como um receptor para os dados a serem enviados para a tela seguinte, que seria a de feed/principal.
  
-```Abaixo uma demonstração de ambas as telas (que não foram incluídas no design original):```
+```Abaixo uma demonstração de ambas as telas (que não foram incluídas no design original) junto a tela da passagem de dados funcionando:```
 
 
 ![Telas Novas](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/MVP/Telas%20Novas%20(2).png)
