@@ -10,4 +10,3 @@ Para que a passagem de dados pudesse ser feita de forma eficiente, foram introdu
 ![Telas Novas](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/MVP/Telas%20Novas%20(2).png)
 
 ``` E mais abaixo, um vídeo do funcionamento da passagem de dados:```
-[Vídeo das Telas funcionando](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/2024-06-13%2020-45-15.mkv)
