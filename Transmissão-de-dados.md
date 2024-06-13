@@ -7,6 +7,6 @@ Para que a passagem de dados pudesse ser feita de forma eficiente, foram introdu
 ```Abaixo uma demonstração de ambas as telas (que não foram incluídas no design original):```
 
 
-![Telas Novas](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/MVP/Telas%20Novas.png)
+![Telas Novas](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/MVP/Telas%20Novas%20(2).png)
 
 ``` E mais abaixo, um vídeo do funcionamento da passagem de dados:```
