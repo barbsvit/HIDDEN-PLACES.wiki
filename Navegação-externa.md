@@ -1,1 +1,3 @@
-cddv
+## Descrição
+
+Durante o terceiro bimestre foi nos instruído que o aplicativo pudesse utilizar de navegação externa, isto é, que ele tivesse uma página ou botão capaz de encaminhar a aplicação para um site ou aplicativo externo dentro do do aparelho celular escolhido. Além disto, também foram solicitadas as telas faltantes, cujo as quais ainda possuem certas coisas a serem aprimoradas e melhoradas a longo prazo. 
