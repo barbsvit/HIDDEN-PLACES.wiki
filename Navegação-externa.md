@@ -6,3 +6,8 @@ Durante o terceiro bimestre foi nos instruído que o aplicativo pudesse utilizar
 
 Como vai ser possível perceber, algumas telas irão ter de passar por aprimoramentos, como a modificação das cores, pois pode afetar espectadores foto sensíveis. Contudo, até o presente momento, as telas estão desta forma: 
 
+![Telas ](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/MVP/1.png)
+![Telas ](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/MVP/2.png)
+![Telas ](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/MVP/3.png)
+![Telas ](https://github.com/barbsvit/HIDDEN-PLACES/blob/main/MVP/4.png)
+
